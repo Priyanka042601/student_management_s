@@ -2,6 +2,7 @@ import request from "supertest";
 import jwt from "jsonwebtoken";
 import app from "../src/app.js";
 import "dotenv/config";
+import { describe, test, expect } from "@jest/globals";
 
 const JWT_SECRET = process.env.JWT_SECRET;
 

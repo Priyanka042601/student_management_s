@@ -11,6 +11,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
+    env:
+        JWT_SECRET: 2a4ae7547d6b6f90c4d64b6162fbbebc776f467485f41024d3cff28a71d8a511e73c59788399fe4244c4f0a440bcb30a1c407675a232437994c6b952c5c53ea3
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
